@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 物理材质(PBR Metallic-Roughness)表面着色器，计算 Schlick Fresnel 反射率与能量守恒漫反射分量，确保金属度=1 时漫反射为 0。",
+  "domain": "金属度、粗糙度与法线入射角点积(NdotL)共 24 组 PBR 着色验证。",
+  "mutant": [
+    "    let diffuse = ((1000 - req.metallic) * req.albedo * req.ndotl) / 1000000;",
+    "    let diffuse = (req.albedo * req.ndotl) / 1000;"
+  ]
+}
