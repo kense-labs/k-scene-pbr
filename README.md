@@ -1,6 +1,6 @@
 # k-scene-pbr
 
-K1498 · 物理材质计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1498 · 物理材质计算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 物理材质(PBR Metallic-Roughness)表面着色器，计算 Schlick Fresnel 反射率与能量守恒漫反射分量，确保金属度=1 时漫反射为 0。
 
@@ -11,7 +11,7 @@ K1498 · 物理材质计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_pbr;`：
 
 ```sh
-k add kense-labs/k-scene-pbr --version "^0.1.0"
+k add kense-labs/k-scene-pbr --version "^0.1.1"
 k lock
 k audit
 ```
