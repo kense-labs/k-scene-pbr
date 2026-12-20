@@ -1,7 +1,7 @@
 namespace scene_pbr;
 
 import std;
-import .internal.core;
+import .internal.scene_pbr_core;
 
 struct PbrInput {
     albedo:    i64 = 800,
@@ -34,7 +34,7 @@ fn shade_surface(req: PbrInput&) -> PbrShade {
         return PbrShade { ok: false, rc: 2, .. };
     }
     let f0 = 40 + ((req.albedo - 40) * req.metallic) / 1000;
-    let fres = core::fresnel_schlick_milli(f0, req.ndotv);
+    let fres = scene_pbr_core::fresnel_schlick_milli(f0, req.ndotv);
     let diffuse = ((1000 - req.metallic) * req.albedo * req.ndotl) / 1000000;
     let spec = (fres * (1000 - req.roughness / 2) * req.ndotl) / 1000000;
     return PbrShade { ok: true, rc: 0, diffuse: diffuse, specular_f0: f0, total_out: diffuse + spec };

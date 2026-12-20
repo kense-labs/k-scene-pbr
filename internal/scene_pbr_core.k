@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_pbr_core;
 
 import std;
 

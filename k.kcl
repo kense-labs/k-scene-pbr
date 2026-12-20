@@ -1,6 +1,6 @@
 package {
     name = "scene_pbr"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1498 K 物理材质计算 (图形与媒体 / 三维内容)"
