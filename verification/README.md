@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `8cb8e7dc57f93112db81e38745bae0616f37926d`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `f4e1d485af87c735c3062c3d26a46184b04fd065`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为纯 K 物理材质(PBR Metallic-Roughness)表面着色器，计算 Schlick Fresnel 反射率与能量守恒漫反射分量，确保金属度=1 时漫反射为 0。
 - [独立判据及枚举](model.k) 生成 6 个观察值，期望为真的有 2 个，为假的有 4 个。
 - 输入边界为金属度、粗糙度与法线入射角点积(NdotL)共 24 组 PBR 着色验证。
