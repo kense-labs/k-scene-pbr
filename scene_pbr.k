@@ -19,14 +19,14 @@ struct PbrShade {
     total_out:   i64  = 0,
 }
 
-fn pbr_diagnostic(rc: i64) -> const u8[:] {
+inline fn pbr_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "pbr_material_out_of_range"; }
     if rc == 2 { return "invalid_dot_product"; }
     return "unknown_error";
 }
 
-fn shade_surface(req: PbrInput&) -> PbrShade {
+inline fn shade_surface(req: PbrInput&) -> PbrShade {
     if req.albedo < 0 || req.albedo > 1000 || req.metallic < 0 || req.metallic > 1000 || req.roughness < 0 || req.roughness > 1000 {
         return PbrShade { ok: false, rc: 1, .. };
     }
